@@ -1,0 +1,21 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets
+.env
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
